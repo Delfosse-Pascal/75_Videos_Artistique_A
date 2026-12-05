@@ -1,0 +1,71 @@
+{
+  "verified": "2026-06-06",
+  "targets": [
+    {
+      "label": "Accueil",
+      "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html",
+      "http": "200",
+      "source": "menu.js (racine)"
+    },
+    {
+      "label": "Menu Rapide",
+      "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/proget/index.html",
+      "http": "200",
+      "source": "menu.js"
+    },
+    {
+      "label": "Aleatoire",
+      "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/aliatoires/index.html",
+      "http": "200",
+      "source": "menu.js"
+    },
+    {
+      "label": "Mes Bannieres",
+      "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Bannieres_De_Pascal/index.html",
+      "http": "200",
+      "source": "menu.js"
+    },
+    {
+      "label": "Musique Pascal",
+      "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Musique_Finale_Pascal/index.html",
+      "http": "200",
+      "source": "menu.js"
+    },
+    {
+      "label": "Menu Sociaux",
+      "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/menusociaux/index.html",
+      "http": "200",
+      "source": "menu.js"
+    },
+    {
+      "label": "Mon Arts",
+      "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Mes-videos-Arts/index.html",
+      "http": "200",
+      "source": "menu.js"
+    },
+    {
+      "label": "Video en ligne",
+      "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Video_En_Ligne/index.html",
+      "http": "200",
+      "source": "menu.js"
+    },
+    {
+      "label": "Clips Video",
+      "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/clipenligne/index.html",
+      "http": "200",
+      "source": "menu.js"
+    },
+    {
+      "label": "Folie De Pascal",
+      "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Index_De_Folie_De_Pascal/index.html",
+      "http": "200",
+      "source": "menu.js"
+    },
+    {
+      "label": "Illution Optique",
+      "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Optical_Full_Life/index.htm",
+      "http": "200",
+      "source": "menu.js"
+    }
+  ]
+}
